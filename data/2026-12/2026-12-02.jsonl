@@ -43,3 +43,18 @@
 {"provider":"openai","model":"x-ai/grok-4.7","status":"healthy","ttft_ms":1012,"latency_ms":1025,"tokens_per_sec":3064.5189620847996,"token_count":41,"timestamp":"2026-12-02T02:00:09Z"}
 {"provider":"openai","model":"x-ai/grok-4.5","status":"healthy","ttft_ms":1172,"latency_ms":1636,"tokens_per_sec":66.84549259096852,"token_count":31,"timestamp":"2026-12-02T02:00:10Z"}
 {"provider":"openai","model":"x-ai/grok-4.6","status":"healthy","ttft_ms":1623,"latency_ms":1666,"tokens_per_sec":1261.822547044425,"token_count":54,"timestamp":"2026-12-02T02:00:10Z"}
+{"provider":"openai","model":"openai/gpt-6-luna","status":"degraded","ttft_ms":0,"latency_ms":6183,"tokens_per_sec":0,"token_count":0,"error":"received HTTP 200 but no content tokens","timestamp":"2026-12-02T03:00:06Z"}
+{"provider":"openai","model":"openai/gpt-6.1-sol","status":"healthy","ttft_ms":6645,"latency_ms":6733,"tokens_per_sec":125.26809364942467,"token_count":11,"timestamp":"2026-12-02T03:00:07Z"}
+{"provider":"openai","model":"openai/gpt-6.2-sol","status":"healthy","ttft_ms":5976,"latency_ms":6142,"tokens_per_sec":66.13475604665115,"token_count":11,"timestamp":"2026-12-02T03:00:06Z"}
+{"provider":"openai","model":"anthropic/claude-opus-5.5","status":"healthy","ttft_ms":6420,"latency_ms":6547,"tokens_per_sec":109.74348088448855,"token_count":14,"timestamp":"2026-12-02T03:00:07Z"}
+{"provider":"openai","model":"anthropic/claude-haiku-5.5","status":"healthy","ttft_ms":5827,"latency_ms":5902,"tokens_per_sec":185.9447177057025,"token_count":14,"timestamp":"2026-12-02T03:00:06Z"}
+{"provider":"openai","model":"anthropic/claude-sonnet-5.5","status":"healthy","ttft_ms":563,"latency_ms":674,"tokens_per_sec":125.93411744052686,"token_count":14,"timestamp":"2026-12-02T03:00:07Z"}
+{"provider":"openai","model":"google/gemini-4-neon","status":"healthy","ttft_ms":0,"latency_ms":2582,"tokens_per_sec":7.744947490952155,"token_count":20,"timestamp":"2026-12-02T03:00:09Z"}
+{"provider":"openai","model":"google/gemini-3.8-flash","status":"healthy","ttft_ms":0,"latency_ms":1689,"tokens_per_sec":10.060927026990163,"token_count":17,"timestamp":"2026-12-02T03:00:08Z"}
+{"provider":"openai","model":"google/gemini-4-carbon","status":"healthy","ttft_ms":0,"latency_ms":15016,"tokens_per_sec":1.331887953963717,"token_count":20,"timestamp":"2026-12-02T03:00:22Z"}
+{"provider":"openai","model":"deepseek/deepseek-v4.1-flash-1017","status":"healthy","ttft_ms":0,"latency_ms":526,"tokens_per_sec":37.99122261430262,"token_count":20,"timestamp":"2026-12-02T03:00:07Z"}
+{"provider":"openai","model":"deepseek/deepseek-v4.1-flash","status":"healthy","ttft_ms":0,"latency_ms":524,"tokens_per_sec":38.162347055020554,"token_count":20,"timestamp":"2026-12-02T03:00:07Z"}
+{"provider":"openai","model":"deepseek/deepseek-v4-flash-0731","status":"healthy","ttft_ms":0,"latency_ms":828,"tokens_per_sec":24.134158728158507,"token_count":20,"timestamp":"2026-12-02T03:00:08Z"}
+{"provider":"openai","model":"x-ai/grok-4.7","status":"healthy","ttft_ms":663,"latency_ms":677,"tokens_per_sec":2617.817417997233,"token_count":36,"timestamp":"2026-12-02T03:00:08Z"}
+{"provider":"openai","model":"x-ai/grok-4.5","status":"healthy","ttft_ms":845,"latency_ms":990,"tokens_per_sec":213.2842586894501,"token_count":31,"timestamp":"2026-12-02T03:00:09Z"}
+{"provider":"openai","model":"x-ai/grok-4.6","status":"healthy","ttft_ms":1829,"latency_ms":1853,"tokens_per_sec":2594.2360426753503,"token_count":62,"timestamp":"2026-12-02T03:00:10Z"}
