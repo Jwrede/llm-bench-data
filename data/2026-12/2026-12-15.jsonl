@@ -223,3 +223,18 @@
 {"provider":"openai","model":"x-ai/grok-4.7","status":"healthy","ttft_ms":1320,"latency_ms":1389,"tokens_per_sec":645.1397579160368,"token_count":45,"timestamp":"2026-12-15T14:00:03Z"}
 {"provider":"openai","model":"x-ai/grok-4.5","status":"healthy","ttft_ms":1445,"latency_ms":1531,"tokens_per_sec":463.03296454378324,"token_count":40,"timestamp":"2026-12-15T14:00:04Z"}
 {"provider":"openai","model":"x-ai/grok-4.3","status":"healthy","ttft_ms":1567,"latency_ms":1676,"tokens_per_sec":842.6723643042632,"token_count":92,"timestamp":"2026-12-15T14:00:04Z"}
+{"provider":"openai","model":"openai/gpt-6-luna","status":"healthy","ttft_ms":17267,"latency_ms":17318,"tokens_per_sec":398.1221058015866,"token_count":20,"timestamp":"2026-12-15T15:00:17Z"}
+{"provider":"openai","model":"openai/gpt-6.2-sol","status":"healthy","ttft_ms":11375,"latency_ms":11516,"tokens_per_sec":77.97005003097112,"token_count":11,"timestamp":"2026-12-15T15:00:11Z"}
+{"provider":"openai","model":"openai/gpt-6.1-sol","status":"healthy","ttft_ms":11354,"latency_ms":11424,"tokens_per_sec":158.39847278528478,"token_count":11,"timestamp":"2026-12-15T15:00:11Z"}
+{"provider":"openai","model":"anthropic/claude-opus-5.5","status":"healthy","ttft_ms":11037,"latency_ms":11216,"tokens_per_sec":78.37163887132525,"token_count":14,"timestamp":"2026-12-15T15:00:11Z"}
+{"provider":"openai","model":"anthropic/claude-haiku-5.5","status":"healthy","ttft_ms":10904,"latency_ms":10939,"tokens_per_sec":378.23478755686693,"token_count":13,"timestamp":"2026-12-15T15:00:11Z"}
+{"provider":"openai","model":"anthropic/claude-sonnet-5.5","status":"healthy","ttft_ms":482,"latency_ms":605,"tokens_per_sec":113.37110469840954,"token_count":14,"timestamp":"2026-12-15T15:00:11Z"}
+{"provider":"openai","model":"google/gemini-4-neon","status":"healthy","ttft_ms":1218,"latency_ms":1259,"tokens_per_sec":486.7651003052504,"token_count":20,"timestamp":"2026-12-15T15:00:12Z"}
+{"provider":"openai","model":"google/gemini-3.8-flash","status":"healthy","ttft_ms":0,"latency_ms":1722,"tokens_per_sec":9.87067641242367,"token_count":17,"timestamp":"2026-12-15T15:00:13Z"}
+{"provider":"openai","model":"google/gemini-4-hydrogen","status":"error","ttft_ms":0,"latency_ms":0,"tokens_per_sec":0,"token_count":0,"error":"HTTP 502 from OpenAI: {\"error\":{\"message\":\"Provider returned error\",\"code\":502,\"metadata\":{\"raw\":\"{\\n  \\\"error\\\": {\\n    \\\"code\\\": 403,\\n    \\\"message\\\": \\\"Request rejected due to terms of use violation. Your account has b","timestamp":"2026-12-15T15:00:11Z"}
+{"provider":"openai","model":"deepseek/deepseek-v4.1-flash-1017","status":"healthy","ttft_ms":0,"latency_ms":616,"tokens_per_sec":32.4372894343493,"token_count":20,"timestamp":"2026-12-15T15:00:12Z"}
+{"provider":"openai","model":"deepseek/deepseek-v4.1-flash","status":"healthy","ttft_ms":0,"latency_ms":647,"tokens_per_sec":30.890414053658127,"token_count":20,"timestamp":"2026-12-15T15:00:12Z"}
+{"provider":"openai","model":"deepseek/deepseek-v4-flash-0731","status":"healthy","ttft_ms":0,"latency_ms":767,"tokens_per_sec":26.04879090922725,"token_count":20,"timestamp":"2026-12-15T15:00:13Z"}
+{"provider":"openai","model":"x-ai/grok-4.7","status":"healthy","ttft_ms":696,"latency_ms":772,"tokens_per_sec":475.6897372357281,"token_count":36,"timestamp":"2026-12-15T15:00:13Z"}
+{"provider":"openai","model":"x-ai/grok-4.5","status":"healthy","ttft_ms":5980,"latency_ms":6138,"tokens_per_sec":202.45983255445665,"token_count":32,"timestamp":"2026-12-15T15:00:18Z"}
+{"provider":"openai","model":"x-ai/grok-4.3","status":"healthy","ttft_ms":2762,"latency_ms":2873,"tokens_per_sec":1481.3761927020398,"token_count":164,"timestamp":"2026-12-15T15:00:16Z"}
